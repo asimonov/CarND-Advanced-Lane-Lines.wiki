@@ -1,3 +1,3 @@
 blah
 
-test a [link](test)
+test a [link](test page)
