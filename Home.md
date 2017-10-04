@@ -1,6 +1,6 @@
 # Goal
 
-We are all here students at Udacity. We have gotten to the end of the SDC nanodegree and have proven that each of us can deal with highly challenging development tasks and use a variety of tools in creative ways to achieve the goals individually. This project adds another dimension to this by giving us an opportunity to collaborate as a team. 
+We are all here students at Udacity. We have gotten to the end of the SDC nanodegree and have proven that each of us can deal with highly challenging development tasks and use a variety of tools in creative ways to achieve the goals individually. This project adds another dimension to this by giving us an opportunity to *collaborate* as a team. 
 
 # Guidelines
 
